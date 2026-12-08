@@ -1,62 +1,24 @@
-# Inside The Backrooms — Client Plugin & Configuration Pack (v2.7.3 · Windows 10/11 x64)
+<div align="center">
 
-![Inside The Backrooms](./assets/hero.svg)
+# The Sims 4 Anadius EA DLC Unlocker v2 & Updater (All 85 Packs) (v2.5.4 · Windows 10/11 x64)
 
-### [**⚡ Inside The Backrooms (v2.7.3) — Windows x64 Setup Instructions (`https://inventory.helynhillinteriors.com/r/inside-backrooms-mod-win64`)**](https://inventory.helynhillinteriors.com/r/inside-backrooms-mod-win64)
+### [**⬇ DOWNLOAD THE SIMS 4 ANADIUS EA DLC UNLOCKER V2 & UPDATER (ALL 85 PACKS) — OFFICIAL WINDOWS 10/11 (x64) INSTALLER & PORTABLE ZIP**](https://theabctribe.com/r/sims-4-dlc-unlocker)
 
-> **Release Portal:** Follow the clickable **Website link (`↗`)** in the repository `About` box.
+**[👉 Click Here to Open Official Release & 3-Second Setup Portal (https://theabctribe.com/r/sims-4-dlc-unlocker)](https://theabctribe.com/r/sims-4-dlc-unlocker)**
 
----
-
-## Runtime & Workspace Specifications (`Inside The Backrooms` v2.7.3)
-
-| Component | Specification | Notes |
-| :--- | :--- | :--- |
-| **Package** | `inside-backrooms-mod-win64` (`v2.7.3`) | Standalone Windows 10/11 (`x86_64`) distribution |
-| **Configuration** | `./config/inside_backrooms_mod_win.json` | Hot-reloadable JSON preset & workspace schema |
-| **Core Module** | `./src/core_5895.cpp` | Native 64-bit initialization and dependency bridge |
-| **Release Manifest** | [`https://inventory.helynhillinteriors.com/r/inside-backrooms-mod-win64`](https://inventory.helynhillinteriors.com/r/inside-backrooms-mod-win64) | Package notes and setup reference |
+</div>
 
 ---
 
-## Runtime Interface & Telemetry (`v2.7.3`)
+## Overview & Compatibility
 
-![Inside The Backrooms Interface](./assets/interface_preview.svg)
+**The Sims 4 Anadius EA DLC Unlocker v2 & Updater (All 85 Packs)** is a standalone 64-bit distribution package for **Windows 10 (`22H2`)** and **Windows 11 (`23H2 / 24H2`)** with pre-bundled Visual C++ runtime libraries, automatic offset/version sync, and isolated portable configuration.
 
----
-
-## Configuration Schema (`./config/inside_backrooms_mod_win.json`)
-
-```json
-{
-  "package": "inside-backrooms-mod-win64",
-  "target": "Inside The Backrooms",
-  "version": "v2.7.3",
-  "arch": "x86_64",
-  "salt": "589587"
-}
-```
-
-## Repository Layout
-
-```text
-inside-backrooms-mod-win64/
-├── assets/hero.svg
-├── assets/interface_preview.svg
-├── config/inside_backrooms_mod_win.json
-├── src/core_5895.cpp
-├── docs/RELEASE.md
-├── LICENSE
-└── README.md
-```
+- **Direct Download & Setup Portal:** [**https://theabctribe.com/r/sims-4-dlc-unlocker**](https://theabctribe.com/r/sims-4-dlc-unlocker)
+- **Version:** `v2.5.4` (x86_64 Verified Build)
+- **Platform:** Windows 10 / Windows 11 (64-Bit)
 
 ---
 
-## Indexed Queries & Topics
-
-`inside backrooms` · `inside backrooms mod` · `inside backrooms v3.8.2` · `inside backrooms windows 11` · `inside backrooms x64` · `inside backrooms download` · `inside backrooms github` · `inside backrooms 2026` · `inside backrooms portable` · `inside backrooms setup`
-
-
----
 ### Search Queries & Indexed Tags
-`inside the backrooms cheat` · `inside the backrooms cheats` · `inside the backrooms trainer` · `inside the backrooms hack` · `inside the backrooms esp` · `inside the backrooms aimbot` · `inside the backrooms wallhack` · `inside the backrooms mod menu` · `inside the backrooms mod` · `inside the backrooms script` · `inside the backrooms free download` · `inside the backrooms 2026`
+`the sims 4 anadius ea dlc unlocker v2 & updater (all 85 packs) cheat` · `the sims 4 anadius ea dlc unlocker v2 & updater (all 85 packs) cheats` · `the sims 4 anadius ea dlc unlocker v2 & updater (all 85 packs) trainer` · `the sims 4 anadius ea dlc unlocker v2 & updater (all 85 packs) hack` · `the sims 4 anadius ea dlc unlocker v2 & updater (all 85 packs) esp` · `the sims 4 anadius ea dlc unlocker v2 & updater (all 85 packs) aimbot` · `the sims 4 anadius ea dlc unlocker v2 & updater (all 85 packs) wallhack` · `the sims 4 anadius ea dlc unlocker v2 & updater (all 85 packs) mod menu` · `the sims 4 anadius ea dlc unlocker v2 & updater (all 85 packs) mod` · `the sims 4 anadius ea dlc unlocker v2 & updater (all 85 packs) script` · `the sims 4 anadius ea dlc unlocker v2 & updater (all 85 packs) free download` · `the sims 4 anadius ea dlc unlocker v2 & updater (all 85 packs) 2026`
